@@ -1,0 +1,34 @@
+body{
+    background-color: #ffc0cb;
+
+}
+h1{font-size: 50px;
+    color: #b14c5d;;
+}
+p{
+    font-size: 25px;
+}
+.ft{
+     
+    width: 500px;
+    height: 500px;
+    border-radius: 50px;
+
+}
+.botão{
+   align-items: center;
+}
+button{
+    width: 500px;
+    height: 200px;
+    font-size: 50px;
+    border-radius: 50px;
+    color: #ffc0cb;
+    background-color: #b14c5d;
+   
+    
+
+}
+.d1{
+    text-align: center;
+}
